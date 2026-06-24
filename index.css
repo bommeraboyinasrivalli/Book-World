@@ -1,0 +1,231 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* position: sticky; */
+}
+
+body {
+  
+  position:sticky;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background:black;
+  /* background: linear-gradient(navy black); */
+  /* background:linear-gradient( rgb(7, 6, 3)); */
+  color: white;
+  text-align: center;
+  /* background-image: url(https://www.michelmores.com/app/uploads/2023/03/Website-tile-bookd.png); */
+  /* transition: 0.5;
+  position: relative; */
+   /* background: linear-gradient(
+        rgba(255,255,255,0.4),
+        rgba(255,255,255,0.4) */
+    /* ), */
+    /* background-image:url(https://www.michelmores.com/app/uploads/2023/03/Website-tile-bookd.png); */
+    /* background-image: url(https://png.pngtree.com/background/20250112/original/pngtree-open-book-on-a-table-in-library-with-blue-bookshelves-the-picture-image_15742078.jpg); */
+    height: 100vh;
+    
+    background: linear-gradient(
+    rgba(10, 0, 0, 255),
+   
+    rgba(255, 255, 255, 0)
+
+),
+
+  url(https://png.pngtree.com/background/20250112/original/pngtree-open-book-on-a-table-in-library-with-blue-bookshelves-the-picture-image_15742078.jpg);
+
+    /* url("images/book-bg.jpg"); */
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+  /* background: linear-gradient(navy, rgb(0, 0, 0));
+     min-height: 100vh; */
+}
+
+h1 {
+  margin-top: 40px;
+  font-family: Algerian;
+  font-size: 45px;
+}
+h2{
+  /* font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; */
+  color: #e90f7c;
+  text-align: center;
+  line-height: 70px;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  /* font-weight: 100px;
+  font-size: 40px; */
+}
+
+p {
+  line-height: 40px;
+  font-size: 18px;
+}
+
+.search-box {
+  margin: 30px;
+
+}
+
+input {
+  width: 400px;
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  line-height: 20px;
+}
+
+button {
+  padding: 12px 25px;
+  border-radius: 25px;
+  border: none;
+  background-color:white;
+  color: black;
+  cursor: pointer;
+  font-size: 16px;
+}
+h4{
+  line-height: 60px;
+   font-size: 20px; 
+  /* font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; */
+  color:#f8f4f6;
+  /* font-family: Harlow Solid; */
+  /* font-family: Algerian; */
+  font-family: Rockwell Extra ;
+}
+
+ button:hover {
+  background-color:#e68900;
+ }
+
+#books {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 60px;
+  padding: 20px;
+  /* padding-top: 30px; */
+ background-color:rgb(10, 7, 7);
+}
+
+.book-card {
+  /* background: lightgrey; */
+  color:white;
+  width: 220px;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: whitesmoke;
+  background-color:;
+/* 
+  line-height: 500px; */
+}
+
+.book-card img {
+  width: 200px;
+  height: 350px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: whitesmoke;
+  /* line-height: 500px; */
+}
+
+.book-card h3 {
+  font-size: 16px;
+}
+
+.book-card p {
+  color: rgb(7, 1, 1);
+  font-size: 14px;
+}
+.book-card {
+  background:lightgray;
+  color: black;
+  width: 250px;
+  min-height: 30px;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px white;
+  background:rgba(190, 223, 241, 0.952);
+
+} */
+
+.book-card button {
+  margin-top: 30px;
+}
+/* .container{
+
+    background-color:black ;
+} */
+ .content{
+  min-height: 100vh;
+} 
+/* Mobile Responsive Code */
+/* /*@media (max-width: 768px) {
+
+  .content{
+    min-height: 100vh;
+    padding: 30px 15px;
+  }
+
+  h1{
+    font-size: 32px;
+    margin-top: 30px;
+  }
+
+  h2{
+    font-size: 22px;
+    line-height: 40px;
+  }
+
+  p{
+    font-size: 16px;
+    line-height: 28px;
+  }
+
+  .search-box{
+    margin: 25px 0;
+  }
+
+  input{
+    width: 90%;
+    margin-bottom: 15px;
+  }
+
+  button{
+    width: 60%;
+  }
+
+  h4{
+    font-size: 16px;
+    line-height: 30px;
+    padding: 0 10px;
+  }
+
+  .container{
+    padding: 30px 10px;
+  }
+
+  #books{
+    gap: 25px;
+    padding: 10px;
+  }
+
+  .book-card{
+    width: 90%;
+    max-width: 300px;
+  }
+
+  .book-card img{
+    width: 100%;
+    height: 250px;
+  }
+} */
